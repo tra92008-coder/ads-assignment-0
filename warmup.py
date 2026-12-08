@@ -25,6 +25,7 @@ class BankAccount:
         if amount > 0:
             self._balance += amount
             return True
+        return False
 
         # TODO (Commit 3): Implement deposit
         pass
